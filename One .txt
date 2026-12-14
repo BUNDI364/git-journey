@@ -7,3 +7,6 @@ seven
 Eight
 Nine
 Ten
+One 
+Two 
+Three
