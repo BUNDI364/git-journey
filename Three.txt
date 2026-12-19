@@ -3,6 +3,4 @@ Three
 Four
 Five 
 Seven
-ESight
-Fout
-hh
+Eight
