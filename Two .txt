@@ -1,7 +1,2 @@
-Two.
-Three 
-Three
-Dot
-Three
-Four
-Five
+One
+Two
